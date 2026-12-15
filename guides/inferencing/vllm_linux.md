@@ -42,7 +42,7 @@ The steps below outline how to host a vLLM service using GPUs.
 
 1. Navigate to working directory and activate environment:
 ```bash
-cd /home/sealion-user/sealion_test && source/.venv/bin/activate
+cd /home/sealion-user/sealion_test && source .venv/bin/activate
 ```
 
 2. Set relevant values of environment variables. It is necessary to set VLLM_CACHE_ROOT to prevent errors arising from insufficient disk space as a result of using the default vLLM cache directory:
