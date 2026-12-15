@@ -165,7 +165,7 @@ print(completion.choices[0].message.content)
 {% endtab %}
 {% endtabs %}
 
-When reasoning is on, the response carries the reasoning in a field separate from the answer — named `reasoning` or `reasoning_content`. **The reasoning counts toward the output**, so set `max_tokens` high enough to leave room for both the reasoning and the final answer.
+When reasoning is on, the response carries the reasoning in a field separate from the answer — named `reasoning` or `reasoning_content`. **The reasoning counts toward the output**, so set `max_completion_tokens` high enough to leave room for both the reasoning and the final answer.
 
 Not every model on the API supports this. Check the model's own documentation to see whether it does, what its default is, and what it recommends for sampling in each mode — some also document extra controls such as `reasoning_effort` (how much the model reasons before answering) and `preserve_thinking` (whether earlier reasoning stays in context across turns). `aisingapore/Qwen-SEA-LION-v5-27B` is one example that documents both.
 
