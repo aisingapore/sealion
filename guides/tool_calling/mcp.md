@@ -61,6 +61,6 @@ Limits help us mitigate misuse and manage API capacity and help ensure that ever
 
 SEA-LION MCP usage frequency will be subject to rate limits applied on requests per minute (RPM).
 
-As of 04 Jun 2026, our rate limits is set to **10 requests per minute per user**.
+As of 04 Jun 2026, our rate limit is set to **10 requests per minute per user**.
 
 If you have any questions or want to speak about getting a rate limit increase, reach out to [sealion@aisingapore.org](mailto:sealion@aisingapore.org).

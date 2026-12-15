@@ -1,4 +1,4 @@
-# Run SEA-LION Models for Inferenceing
+# Run SEA-LION Models for Inferencing
 This section covers the various environments where SEA-LION models can be hosted, ranging from fully managed cloud services to self-hosted high-performance infrastructure. SEA-LION models are freely available for [download](/models/download_models.md). The following guides provide technical how-tos for setting up SEA-LION inference using different approaches:
 
 1. [Using our provided SEA-LION API](./api.md)
