@@ -240,7 +240,7 @@ Our v1 safety model, `aisingapore/SEA-Guard`, can be used to evaluate potentiall
 
 {% hint style="warning" %}
 
-Note: The safety model **does not** support system prompts or multi-turn conversations.
+Note: The SEA-LION-Guard v1 model **does not** support system prompts or multi-turn conversations.
 
 {% endhint %}
 
